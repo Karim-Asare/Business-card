@@ -1,0 +1,40 @@
+
+.main {
+    margin:20px;
+    font-family: Garamond, Verdana, Tahoma, sans-serif;
+
+}
+.card{
+    border-radius: 20px;
+
+
+    background: #f4d35e;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    margin: 0px auto;
+    /* margin-left: auto; */
+    /* margin-right: auto; */ 
+    /* margin-top: 20px; */
+    padding: 20px;
+    border-bottom: 5px solid #d8cefe;
+    
+
+}
+.propic {
+    width: 150px;
+}
+.cardtext:hover{
+    
+    width:170px;
+    text-align: center;
+    color:#000000
+
+    
+    
+}
+.dotted_border { 
+    border: 1px dotted blue;
+
+
+}
